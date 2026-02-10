@@ -1,0 +1,171 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: Arial;
+}
+
+header{
+    background: #076ac7;
+    padding: 10px;
+    text-align: center;
+    color: white;
+}
+
+nav {
+    background: #afaeae;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: white;
+}
+nav a:hover{
+    text-decoration: underline;
+}
+
+main {
+    flex: 1; 
+    padding: 20px;
+}
+.bio {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;            
+    padding: 20px;
+}
+
+.bio .texto {
+    flex: 1;              
+}
+.texto p{
+    text-align: justify;
+}
+.yo {
+    width: 130px;      
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+    margin-top: 80px;
+}
+
+footer {
+    background: #076ac7;
+    padding: 10px;
+    text-align: center;
+    color: white;
+}
+/******************* PAGINA DE CONTACTO *****************************/
+
+/* CONTENEDOR DEL FORMULARIO Y TABLA */
+.formulario-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    padding: 20px;
+}
+
+/* FORMULARIO */
+.formulario-container form {
+    width: 100%;
+    max-width: 500px; /* ancho máximo deseado */
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+}
+
+/* INPUTS Y TEXTAREA */
+.formulario-container form input,
+.formulario-container form textarea,
+.formulario-container form input[list] {
+    width: 100%;
+    padding: 8px 10px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+    border: 1px solid #999;
+    border-radius: 4px;
+}
+
+.formulario-container form input::placeholder {
+    color: #aaa;
+}
+
+/* FIELDSET */
+.formulario-container form fieldset {
+    border: 1px solid #666;
+    padding: 10px 15px;
+    margin: 15px 0;
+    border-radius: 5px;
+   
+}
+
+.radio{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+/* RADIO Y CHECKBOX */
+.formulario-container form .radio .opcion {
+    display: inline-flex;
+    align-items: center;
+    flex-direction: column;
+    /* margin-right: 25px; */
+}
+
+.check{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.check .opcion{
+    display: flex;
+    justify-content:center ;
+ 
+}
+
+.formulario-container form .opcion input {
+    margin-right: 5px;
+}
+
+/* BOTÓN */
+.formulario-container form button {
+    padding: 10px 20px;
+    background-color: #076ac7;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+
+
+/* TABLA */
+.formulario-container table {
+    width: 100%;
+    max-width: 500px;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.formulario-container table th,
+.formulario-container table td {
+    border: 1px solid #333;
+    padding: 8px;
+    text-align: left;
+}
